@@ -2,7 +2,7 @@ const express = require('express');
 const fs = require('fs');
 const app = express();
 const PORT = 3000;
-
+//comentario para probar workflow
 // Archivo JSON que actúa como base de datos
 const DB_FILE = './users.json';
 
